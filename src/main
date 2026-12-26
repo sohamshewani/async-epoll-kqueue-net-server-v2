@@ -1,0 +1,10 @@
+#include <iostream>
+#include "event_loop.h"
+#include "connection_pool.h"
+
+int main() {
+    EventLoop loop;
+    ConnectionPool pool(&loop);
+    loop.run();
+    return 0;
+}

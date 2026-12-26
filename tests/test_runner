@@ -1,0 +1,9 @@
+#!/bin/bash
+
+cmake .. -B build
+
+cd build
+
+cmake --build . --config Debug
+
+cmake --build . --config Debug --target testrunner
